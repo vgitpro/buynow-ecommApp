@@ -1,7 +1,7 @@
 {
   "name": "buynow",
   "version": "1.0.0",
-  "description": "# Lessons",
+  "description": "Ecommerce Fullstack Application",
   "main": "index.js",
   "scripts": {
     "build": "cd backend && npm install  && cd ../frontend && npm install && npm run build",
@@ -10,12 +10,12 @@
   },
   "repository": {
     "type": "git",
-    "url": "git+https://github.com/vgitpro/mern-buynow.git"
+    "url": "git+https://github.com/vgitpro/buynow-ecommApp.git"
   },
-  "author": "",
+  "author": "VD",
   "license": "ISC",
   "bugs": {
-    "url": "https://github.com/basir/mern-buynow/issues"
+    "url": "https://github.com/vgitpro/buynow-ecommApp/issues"
   },
-  "homepage": "https://github.com/basir/mern-buynow#readme"
+  "homepage": "https://github.com/vgitpro/buynow-ecommApp/blob/572903351a6cd856c4ad9ba5ed525235d29851d1/README.md"
 }
