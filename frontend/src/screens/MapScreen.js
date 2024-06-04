@@ -50,7 +50,7 @@ export default function MapScreen() {
       setGoogleApiKey(data.key);
       getUserCurrentLocation();
     };
-
+    // eslint-disable-next-line
     fetch();
     ctxDispatch({
       type: 'SET_FULLBOX_ON',
